@@ -2,7 +2,9 @@
   <img src="./portada/raokz-portada.svg" alt="raokz" width="100%">
 </p>
 
-## Hi there 👋
+## ¡Hola! Soy raokz 👋
+
+Un simple programador Android, fanático de Linux y sus maravillas. 🐧
 
 <!--
 **raokz/raokz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
