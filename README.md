@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./portada/raokz-portada.svg" alt="raokz" width="100%">
+</p>
+
 ## Hi there 👋
 
 <!--
